@@ -1,0 +1,23 @@
+Product Information
+
+Product Name: TechNova Assist
+
+TechNova Assist is an AI-powered enterprise assistant designed to answer questions using company and product knowledge.
+
+Key Features:
+- Natural-language question answering
+- Retrieval-augmented generation (RAG)
+- Document-based knowledge retrieval
+- Context-aware responses
+- Source-grounded answers
+
+Supported Knowledge Sources:
+- Company documents
+- Product documentation
+- Frequently asked questions
+
+Use Cases:
+- Employee knowledge assistant
+- Customer support
+- Product information lookup
+- Internal documentation search

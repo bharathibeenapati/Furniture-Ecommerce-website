@@ -1,0 +1,21 @@
+Company Information
+
+Company Name: TechNova Solutions
+
+TechNova Solutions is a software and technology company that provides digital solutions, cloud services, and enterprise application support.
+
+Headquarters: Hyderabad, India
+
+Services:
+- Software development
+- Cloud and DevOps services
+- Application support
+- Data analytics
+- AI and automation solutions
+
+Working Hours:
+Monday to Friday, 9:00 AM to 6:00 PM IST
+
+Contact:
+Email: support@technova.example
+Phone: +91-90000-00000

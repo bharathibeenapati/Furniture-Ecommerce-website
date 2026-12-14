@@ -1,0 +1,122 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>RAG Knowledge Assistant</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+
+<body>
+
+    <div class="container">
+
+        <!-- Header -->
+
+        <header class="header">
+
+            <h1>RAG Knowledge Assistant</h1>
+
+            <p>
+                Ask questions from your knowledge base
+            </p>
+
+        </header>
+
+
+        <!-- Chat Area -->
+
+        <div id="chat-box" class="chat-box">
+
+            <div class="message assistant">
+
+                <div class="message-content">
+
+                    Hello! 👋
+
+                    <br><br>
+
+                    I am your RAG assistant.
+                    Ask me something about the documents
+                    in the knowledge base.
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- Loading -->
+
+        <div id="loading"
+             class="loading"
+             style="display: none;">
+
+            Searching knowledge base...
+
+        </div>
+
+
+        <!-- Input Area -->
+
+        <div class="input-area">
+
+            <input
+                type="text"
+                id="question"
+                placeholder="Ask a question..."
+                autocomplete="off"
+            >
+
+            <button
+                id="send-button"
+                onclick="askQuestion()">
+
+                Send
+
+            </button>
+
+        </div>
+
+
+        <!-- Retrieved Context -->
+
+        <div class="context-section">
+
+            <button
+                class="context-button"
+                onclick="toggleContext()">
+
+                Show Retrieved Context
+
+            </button>
+
+            <pre
+                id="context"
+                class="context"
+                style="display: none;">
+            </pre>
+
+        </div>
+
+    </div>
+
+
+    <script src="{{ url_for('static', filename='script.js') }}">
+    </script>
+
+</body>
+
+</html>
+

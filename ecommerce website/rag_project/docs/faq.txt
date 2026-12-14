@@ -1,0 +1,19 @@
+Frequently Asked Questions
+
+Q: What is TechNova Assist?
+A: TechNova Assist is an AI-powered assistant that retrieves relevant information from company documents before generating an answer.
+
+Q: What is RAG?
+A: RAG stands for Retrieval-Augmented Generation. It retrieves relevant information from a knowledge base and provides that information as context to an LLM before generating a response.
+
+Q: What documents are used by the RAG system?
+A: The example knowledge base contains company.txt, product.txt, and faq.txt.
+
+Q: Can the knowledge base be updated?
+A: Yes. Documents can be added or updated and the vector database can be rebuilt or refreshed.
+
+Q: Why use a vector database?
+A: A vector database stores numerical representations (embeddings) of text and enables semantic similarity search.
+
+Q: Does RAG guarantee that every answer is correct?
+A: No. RAG improves grounding by providing retrieved context, but the quality of the answer still depends on the documents, retrieval, and language model.
